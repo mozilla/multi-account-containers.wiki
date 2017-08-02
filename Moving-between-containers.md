@@ -42,3 +42,9 @@ Because the web has many features which makes this hard like `window.opener` thi
 The window change requires a lot more security checking etc that will require additional work. [Bugzilla change](https://bugzilla.mozilla.org/show_bug.cgi?id=1323873).
 
 This enhancement would allow assignment to stay within the same tab and clean history navigations. It doesn't however solve migrating a site from one container to another.
+
+# Think we are wrong?
+
+If you think we are wrong about this, we **really** would like to solve this issue without the privacy impact. Please let us know if you think it is possible!
+
+You can raise an issue on Github or contact us at containers@mozilla.com
