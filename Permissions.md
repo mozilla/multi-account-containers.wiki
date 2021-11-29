@@ -4,6 +4,8 @@
 * **"Access browsing history"**: Required to remove entries from the history generated from Multi-Account Containers when showing the Confirm Page - which lets you decide in which container you want the website to open in if the website is assigned using "Always open in". This is the [history](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/history) permission.
 * **"Access browser tabs"**: Required to access the tabs URL, which is also needed to provide automatic reopening of websites in the correct target container in cases where the currently loaded URL in the tab is relevant to decide whether to stay in a container or open a new one. This is the [tabs](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/tabs) permission.
 * **"Monitor extension usage and manage themes"**: Required to provide [interoperability with other container Add-ons](https://github.com/mozilla/multi-account-containers/wiki/API) by checking if they have the required permissions. This is the [management](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/management) permission.
+* **"Control browser proxy settings"**: Required to configure custom proxy settings per container.
+* **"Exchange messages with programs other than Firefox"**: Required to interact with the Mozilla VPN client if installed. This allows having custom VPN locations per container. The communication happens via [native messaging API](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Native_messaging).
 
 More required and used permissions included in the Add-on that don't show up as special text when installing the Add-on are:
 
