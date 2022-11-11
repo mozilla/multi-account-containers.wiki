@@ -1,8 +1,8 @@
-1. go to about:profiles
+1. Go to about:profiles
 2. open the root directory of the current profile
 3. The following files are used by the extension:
 
-    a. `[root-directory]/containers` - used by the browser to store the containers available, their names, icons and colors.
+    a. `[root-directory]/containers.json` - used by the browser to store the containers available, their names, icons and colors.
 
     b. `[root-directory]/browser-extension-data/@testpilot-containers/storage` - used by the web extension to store assigned containers, also what versions the user opened the container on to show "new" content.
 
