@@ -14,3 +14,21 @@ javascript:(function(c,u){c&&(c=c.trim())&&(u=prompt('URL?',location))&&(u=u.tri
 7. Go to the site you want to run in a specific container.
 8. Click the bookmarklet you created, pick the container name and copy the link.
 9. Create or edit some existing bookmark to set it to this link.
+
+## Keyboard shorcuts
+
+### Modify extension shortcuts
+
+1. Go to about:addons
+1. Click on the gear button over the extension list in the top-right corner
+1. Click "Manage Extension Shortcuts"
+
+<-- TODO: Add Gif animation here -->
+
+### Assign a container to a shortcut
+
+1. Open Multi-Account Containers 
+2. Click on the info button in the top-right corner
+3. In the addon preferences, edit the "Keyboard Shortcuts" section
+
+<-- TODO: Add Gif animation here -->
