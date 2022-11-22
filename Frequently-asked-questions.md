@@ -23,7 +23,7 @@ javascript:(function(c,u){c&&(c=c.trim())&&(u=prompt('URL?',location))&&(u=u.tri
 1. Click on the gear button over the extension list in the top-right corner
 1. Click "Manage Extension Shortcuts"
 
-<-- TODO: Add Gif animation here -->
+<!-- TODO: Add Gif animation here -->
 
 ### Assign a container to a shortcut
 
@@ -31,4 +31,18 @@ javascript:(function(c,u){c&&(c=c.trim())&&(u=prompt('URL?',location))&&(u=u.tri
 2. Click on the info button in the top-right corner
 3. In the addon preferences, edit the "Keyboard Shortcuts" section
 
-<-- TODO: Add Gif animation here -->
+<!-- TODO: Add Gif animation here -->
+
+## Remove "Always open in..." site from a container
+
+*Note: This also includes sites that have been checked to "Remember my decision for this site"*
+
+1. Open Multi-Account Containers
+1. Click "Manage Containers" 
+1. Select the Container you wish to manage
+1. Click "Manage site list" on the Container Edit panel 
+1. Click the trash can icon over the site you wish to remove
+
+<img width="350" 
+     alt=""
+     src="https://user-images.githubusercontent.com/7339076/203365326-714c71ff-a3ff-4b01-8ea4-28a85f817588.gif">
