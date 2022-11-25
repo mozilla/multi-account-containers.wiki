@@ -19,11 +19,13 @@ javascript:(function(c,u){c&&(c=c.trim())&&(u=prompt('URL?',location))&&(u=u.tri
 
 ### Modify extension shortcuts
 
-1. Go to about:addons
+1. Type about:addons in the address bar
 1. Click on the gear button over the extension list in the top-right corner
 1. Click "Manage Extension Shortcuts"
 
-<!-- TODO: Add Gif animation here -->
+<img width="600" 
+     alt=""
+     src="https://user-images.githubusercontent.com/7339076/203876546-734862f4-6c82-4d75-b416-63d36dd6e194.gif">
 
 ### Assign a container to a shortcut
 
@@ -31,7 +33,9 @@ javascript:(function(c,u){c&&(c=c.trim())&&(u=prompt('URL?',location))&&(u=u.tri
 2. Click on the info button in the top-right corner
 3. In the addon preferences, edit the "Keyboard Shortcuts" section
 
-<!-- TODO: Add Gif animation here -->
+<img width="600" 
+     alt=""
+     src="https://user-images.githubusercontent.com/7339076/203876645-88349a68-ec7d-4129-bba9-04ca4e2438a0.gif">
 
 ## Remove "Always open in..." site from a container
 
