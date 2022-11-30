@@ -29,7 +29,7 @@ Once a website can link the histories for two containers, imagine anything you h
 
 # Alternate solutions
 
-[Context Plus](https://addons.mozilla.org/nn-no/firefox/addon/context-plus/) allows right clicking and opening a page in a new container. However reduces or stops all of the privacy advantages of containers.
+[Context Plus](https://addons.mozilla.org/firefox/addon/context-plus/) allows right clicking and opening a page in a new container. However reduces or stops all of the privacy advantages of containers.
 - If you want just tab management, this is what you want.
 - If you care about tracking and the security benefits of containers, this is **not** what you want.
 
