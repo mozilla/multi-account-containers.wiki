@@ -50,3 +50,10 @@ javascript:(function(c,u){c&&(c=c.trim())&&(u=prompt('URL?',location))&&(u=u.tri
 <img width="350" 
      alt=""
      src="https://user-images.githubusercontent.com/7339076/203365326-714c71ff-a3ff-4b01-8ea4-28a85f817588.gif">
+
+## Enable Windows SSO in a specific container
+
+Windows SSO is disabled in containers by default ([See bug 1800971](https://bugzilla.mozilla.org/show_bug.cgi?id=1836016)). There's work in progress to add an option in about:preferences#containers. In the meantime, you can enable Windows SSO in a specific container by:
+
+1. Get the container ID. this is available in containers.json in your Firefox profile directory, in a key called userContextId (47001 for example)
+2. In *about:config*, create a boolean key named `network.http.windows-sso.container-enabled.CONTAINERID`, where CONTAINERID is the ID you found in containers.json, and set it to `true`
