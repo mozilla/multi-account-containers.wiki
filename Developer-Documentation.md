@@ -1,5 +1,19 @@
 ## Debugging containers
 
+
+
+### Access Extension Storage from `about:debugging`
+
+1. Type `about:debugging` in the address bar
+2. Click on "This Firefox" button in the sidebar
+3. Search Multi-Account Containers in the list and click on the "inspect" button
+4. In the newly opened devtool window, go to "Storage" tab
+5. Expand the "Extension Storage" item in the sidebar
+
+Key starting with `siteContainerMap@@_` are website assignments mapping.
+
+### Access Extension Storage from your user profile folder [Outdated] 
+
 1. Go to about:profiles
 1. Open the root directory of the current profile
 1. The following files are used by the extension:
