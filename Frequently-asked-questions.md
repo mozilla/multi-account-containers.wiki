@@ -26,34 +26,3 @@ javascript:(function(c,u){c&&(c=c.trim())&&(u=prompt('URL?',location))&&(u=u.tri
 <img width="600" 
      alt=""
      src="https://user-images.githubusercontent.com/7339076/203876546-734862f4-6c82-4d75-b416-63d36dd6e194.gif">
-
-### Assign a container to a shortcut
-
-1. Open Multi-Account Containers 
-2. Click on the info button in the top-right corner
-3. In the addon preferences, edit the "Keyboard Shortcuts" section
-
-<img width="600" 
-     alt=""
-     src="https://user-images.githubusercontent.com/7339076/203876645-88349a68-ec7d-4129-bba9-04ca4e2438a0.gif">
-
-## Remove "Always open in..." site from a container
-
-*Note: This also includes sites that have been checked to "Remember my decision for this site"*
-
-1. Open Multi-Account Containers
-1. Click "Manage Containers" 
-1. Select the Container you wish to manage
-1. Click "Manage site list" on the Container Edit panel 
-1. Click the trash can icon over the site you wish to remove
-
-<img width="350" 
-     alt=""
-     src="https://user-images.githubusercontent.com/7339076/203365326-714c71ff-a3ff-4b01-8ea4-28a85f817588.gif">
-
-## Enable Windows SSO in a specific container
-
-Windows SSO is disabled in containers by default ([See bug 1800971](https://bugzilla.mozilla.org/show_bug.cgi?id=1836016)). There's work in progress to add an option in about:preferences#containers. In the meantime, you can enable Windows SSO in a specific container by:
-
-1. Get the container ID. this is available in containers.json in your Firefox profile directory, in a key called userContextId (47001 for example)
-2. In *about:config*, create a boolean key named `network.http.windows-sso.container-enabled.CONTAINERID`, where CONTAINERID is the ID you found in containers.json, and set it to `true`
