@@ -1,1 +1,1 @@
-Read our [Frequently Asked Questions](https://github.com/mozilla/multi-account-containers/wiki/Frequently-asked-questions) before opening a bug report.
+Read our [user documentation](https://support.mozilla.org/en-US/kb/containers) before opening a bug report.
